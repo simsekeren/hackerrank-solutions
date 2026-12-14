@@ -2,6 +2,7 @@
 
 | Challenge | Solution | Difficulty | Domain | Subdomain |
 |-----------|----------|------------|--------|-----------|
+| [Playing With Characters](https://www.hackerrank.com/challenges/playing-with-characters/problem?isFullScreen=true) | [C](./c/playing_with_characters.c) | Easy | C | Introduction |
 | ["Hello World!" in C](https://www.hackerrank.com/challenges/hello-world-c/problem?isFullScreen=true) | [C](./c/solve_hello_world_in_c.c) | Easy | C | Introduction |
 | [Loops](https://www.hackerrank.com/challenges/python-loops/problem?isFullScreen=true) | [Python](./python/solve_loops.py) | Easy | Python | Introduction |
 | [Print Function](https://www.hackerrank.com/challenges/python-print/problem?isFullScreen=true) | [Python](./python/solve_print_function.py) | Easy | Python | Introduction |
